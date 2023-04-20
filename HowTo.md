@@ -35,3 +35,37 @@
 * ライセンスの表記内容
   * MITのライセンスなどを記載してください
 
+
+## ライセンス一覧を更新する仕方
+
+1. メニューのSyskenTLib > LicenseMaster > Outputを押します
+2. ファイルが更新されます
+
+Unityプロジェクトからすべてのライセンスファイルを検索します
+
+* 更新されるファイル
+  * Assets/SyskenTLib/LicenseMaster/LicenseShowOnlyHtml
+    * ライセンス表記が必要なライセンス一覧が表記されたHTMLファイルです。
+  * Assets/SyskenTLib/LicenseMaster/LicenseShowOnlyMarkdown
+    * ライセンス表記が必要なライセンス一覧が表記されたMarkdownファイルです。
+  * Assets/SyskenTLib/LicenseMaster/LicenseShowOnlyTxt
+    * ライセンス表記が必要なライセンス一覧が表記されたテキストファイルです。
+  * Unityプロジェクトのルートフォルダ/LICENSE_LIST.md
+    * このプロジェクトにあったライセンスをすべて表記されます。
+
+
+
+## ライセンス表記が必要な一覧をアプリ実行中に取得する仕方
+
+1. LicenseManagerプレファブをシーンに追加します
+2. 追加したPrefabのLicenseManagerクラスを別のスクリプトから呼び出せるようにします
+3. LicenseManagerクラスのGetLicenseConfigsHTML,GetLicenseConfigsMarkdown,GetLicenseConfigsTxtでそれぞれのファイルを取得できます
+4. LicenseManagerクラスのGetLicenseConfigsで個別のライセンスファイルを取得できます。
+
+
+サンプル
+
+<img width="1185" alt="スクリーンショット 2023-04-21 2 20 17" src="https://user-images.githubusercontent.com/6370321/233441155-c07872bd-066a-4689-9741-c77fe7a34ee3.png">
+
+
+
