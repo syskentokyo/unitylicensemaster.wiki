@@ -68,4 +68,16 @@ Unityプロジェクトからすべてのライセンスファイルを検索し
 <img width="1185" alt="スクリーンショット 2023-04-21 2 20 17" src="https://user-images.githubusercontent.com/6370321/233441155-c07872bd-066a-4689-9741-c77fe7a34ee3.png">
 
 
+## ライセンスメモ作成機能
+
+ライセンス設定ファイルと同じフォルダにマークダウンでライセンスの情報を記載します。
+すでにファイルが有る場合は作成しません。更新したい場合は、ファイル
+
+1. メニューのSyskenTLib > LicenseMaster > OutputEachLicenseMemoを押します
+
+![スクリーンショット 2023-07-27 0 15 13](https://github.com/syskentokyo/unitylicensemaster/assets/6370321/c1cdada3-b723-4b68-aa8f-a8a167e6fd24)
+
+
+
+
 
